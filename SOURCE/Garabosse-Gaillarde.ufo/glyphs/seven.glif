@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven" format="1">
+  <advance width="483"/>
+  <unicode hex="0037"/>
+  <outline>
+    <contour>
+      <point x="124" y="-165" type="line" smooth="yes"/>
+      <point x="129" y="-167"/>
+      <point x="135" y="-165"/>
+      <point x="138" y="-160" type="curve" smooth="yes"/>
+      <point x="479" y="489" type="line" smooth="yes"/>
+      <point x="483" y="496"/>
+      <point x="479" y="501"/>
+      <point x="472" y="501" type="curve" smooth="yes"/>
+      <point x="35" y="501" type="line" smooth="yes"/>
+      <point x="29" y="501"/>
+      <point x="25" y="497"/>
+      <point x="24" y="492" type="curve" smooth="yes"/>
+      <point x="3" y="410" type="line" smooth="yes"/>
+      <point x="-1" y="396"/>
+      <point x="7" y="385"/>
+      <point x="21" y="388" type="curve" smooth="yes"/>
+      <point x="52" y="394"/>
+      <point x="77" y="398"/>
+      <point x="138" y="398" type="curve" smooth="yes"/>
+      <point x="348" y="398" type="line"/>
+      <point x="73" y="-136" type="line" smooth="yes"/>
+      <point x="70" y="-142"/>
+      <point x="71" y="-147"/>
+      <point x="77" y="-149" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-07 12:20:01 +0000</string>
+    </dict>
+  </lib>
+</glyph>

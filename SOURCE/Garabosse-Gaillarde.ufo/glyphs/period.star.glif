@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="period.star" format="1">
+  <advance width="180"/>
+  <outline>
+    <contour>
+      <point x="90" y="-25" type="curve" smooth="yes"/>
+      <point x="107" y="-25"/>
+      <point x="104" y="15"/>
+      <point x="118" y="28" type="curve" smooth="yes"/>
+      <point x="132" y="40"/>
+      <point x="170" y="35"/>
+      <point x="170" y="57" type="curve" smooth="yes"/>
+      <point x="170" y="76"/>
+      <point x="133" y="71"/>
+      <point x="118" y="83" type="curve" smooth="yes"/>
+      <point x="105" y="95"/>
+      <point x="107" y="142"/>
+      <point x="90" y="142" type="curve" smooth="yes"/>
+      <point x="73" y="142"/>
+      <point x="76" y="97"/>
+      <point x="63" y="83" type="curve" smooth="yes"/>
+      <point x="51" y="71"/>
+      <point x="10" y="75"/>
+      <point x="10" y="57" type="curve" smooth="yes"/>
+      <point x="10" y="35"/>
+      <point x="50" y="40"/>
+      <point x="62" y="28" type="curve" smooth="yes"/>
+      <point x="75" y="15"/>
+      <point x="73" y="-25"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-06 14:43:53 +0000</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutecomb" format="1">
+  <advance width="264"/>
+  <unicode hex="0301"/>
+  <outline>
+    <component base="acute"/>
+    <contour>
+      <point x="82" y="480" type="move" name="_top"/>
+    </contour>
+    <contour>
+      <point x="82" y="774" type="move" name="top"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-06 14:44:40 +0000</string>
+    </dict>
+  </lib>
+</glyph>

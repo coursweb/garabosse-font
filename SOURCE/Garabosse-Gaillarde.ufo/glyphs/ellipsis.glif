@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ellipsis" format="1">
+  <advance width="569"/>
+  <unicode hex="2026"/>
+  <outline>
+    <contour>
+      <point x="476" y="-9" type="curve" smooth="yes"/>
+      <point x="516" y="-9"/>
+      <point x="547" y="21"/>
+      <point x="547" y="61" type="curve" smooth="yes"/>
+      <point x="547" y="101"/>
+      <point x="516" y="131"/>
+      <point x="476" y="131" type="curve" smooth="yes"/>
+      <point x="437" y="131"/>
+      <point x="406" y="101"/>
+      <point x="406" y="61" type="curve" smooth="yes"/>
+      <point x="406" y="21"/>
+      <point x="437" y="-9"/>
+    </contour>
+    <contour>
+      <point x="94" y="-9" type="curve" smooth="yes"/>
+      <point x="132" y="-9"/>
+      <point x="163" y="21"/>
+      <point x="163" y="61" type="curve" smooth="yes"/>
+      <point x="163" y="101"/>
+      <point x="132" y="131"/>
+      <point x="94" y="131" type="curve" smooth="yes"/>
+      <point x="53" y="131"/>
+      <point x="22" y="101"/>
+      <point x="22" y="61" type="curve" smooth="yes"/>
+      <point x="22" y="21"/>
+      <point x="53" y="-9"/>
+    </contour>
+    <contour>
+      <point x="285" y="-9" type="curve" smooth="yes"/>
+      <point x="324" y="-9"/>
+      <point x="355" y="21"/>
+      <point x="355" y="61" type="curve" smooth="yes"/>
+      <point x="355" y="101"/>
+      <point x="324" y="131"/>
+      <point x="285" y="131" type="curve" smooth="yes"/>
+      <point x="245" y="131"/>
+      <point x="214" y="101"/>
+      <point x="214" y="61" type="curve" smooth="yes"/>
+      <point x="214" y="21"/>
+      <point x="245" y="-9"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-06 14:43:46 +0000</string>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>period</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>period</string>
+    </dict>
+  </lib>
+</glyph>

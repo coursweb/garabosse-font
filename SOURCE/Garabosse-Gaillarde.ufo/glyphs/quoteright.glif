@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quoteright" format="1">
+  <advance width="230"/>
+  <unicode hex="2019"/>
+  <outline>
+    <contour>
+      <point x="64" y="549" type="curve" smooth="yes"/>
+      <point x="131" y="549"/>
+      <point x="208" y="610"/>
+      <point x="208" y="705" type="curve" smooth="yes"/>
+      <point x="208" y="790"/>
+      <point x="151" y="850"/>
+      <point x="93" y="850" type="curve" smooth="yes"/>
+      <point x="49" y="850"/>
+      <point x="22" y="829"/>
+      <point x="22" y="794" type="curve" smooth="yes"/>
+      <point x="22" y="760"/>
+      <point x="45" y="738"/>
+      <point x="84" y="738" type="curve" smooth="yes"/>
+      <point x="117" y="738"/>
+      <point x="138" y="711"/>
+      <point x="138" y="680" type="curve" smooth="yes"/>
+      <point x="138" y="638"/>
+      <point x="96" y="598"/>
+      <point x="64" y="586" type="curve" smooth="yes"/>
+      <point x="50" y="581"/>
+      <point x="42" y="575"/>
+      <point x="42" y="565" type="curve" smooth="yes"/>
+      <point x="42" y="555"/>
+      <point x="50" y="549"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-06 14:43:46 +0000</string>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>quotedblright</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>quotedblright</string>
+    </dict>
+  </lib>
+</glyph>

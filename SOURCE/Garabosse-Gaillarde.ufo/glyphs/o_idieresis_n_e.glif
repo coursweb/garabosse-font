@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="o_idieresis_n_e" format="1">
+  <advance width="1861"/>
+  <unicode hex="F3980"/>
+  <outline>
+    <component base="o_idieresis"/>
+    <component base="n" xOffset="806"/>
+    <component base="e" xOffset="1393"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-04-16 12:19:34 +0000</string>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>e</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acute" format="1">
+  <advance width="285"/>
+  <unicode hex="00B4"/>
+  <outline>
+    <contour>
+      <point x="72" y="619" type="curve"/>
+      <point x="239" y="813" type="line"/>
+      <point x="263" y="843"/>
+      <point x="202" y="877"/>
+      <point x="183" y="847" type="curve"/>
+      <point x="42" y="638" type="line"/>
+      <point x="31" y="616"/>
+      <point x="60" y="602"/>
+    </contour>
+    <contour>
+      <point x="52" y="500" type="move" name="_top"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-04-16 12:31:27 +0000</string>
+    </dict>
+  </lib>
+</glyph>

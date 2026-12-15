@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="C" format="1">
+  <advance width="746"/>
+  <unicode hex="0043"/>
+  <outline>
+    <contour>
+      <point x="426" y="-15" type="curve" smooth="yes"/>
+      <point x="584" y="-15"/>
+      <point x="688" y="42"/>
+      <point x="703" y="114" type="curve" smooth="yes"/>
+      <point x="715" y="171"/>
+      <point x="715" y="221"/>
+      <point x="667" y="221" type="curve" smooth="yes"/>
+      <point x="594" y="221"/>
+      <point x="565" y="94"/>
+      <point x="427" y="94" type="curve" smooth="yes"/>
+      <point x="274" y="94"/>
+      <point x="203" y="264"/>
+      <point x="202" y="402" type="curve" smooth="yes"/>
+      <point x="201" y="543"/>
+      <point x="270" y="707"/>
+      <point x="428" y="707" type="curve" smooth="yes"/>
+      <point x="549" y="707"/>
+      <point x="587" y="582"/>
+      <point x="660" y="582" type="curve" smooth="yes"/>
+      <point x="708" y="582"/>
+      <point x="708" y="632"/>
+      <point x="696" y="689" type="curve" smooth="yes"/>
+      <point x="681" y="761"/>
+      <point x="607" y="815"/>
+      <point x="428" y="815" type="curve" smooth="yes"/>
+      <point x="216" y="815"/>
+      <point x="32" y="641"/>
+      <point x="32" y="401" type="curve" smooth="yes"/>
+      <point x="32" y="180"/>
+      <point x="180" y="-15"/>
+    </contour>
+    <contour>
+      <point x="426" y="35" type="move" name="bottom"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-09 07:46:44 +0000</string>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>O</string>
+    </dict>
+  </lib>
+</glyph>

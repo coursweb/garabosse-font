@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less" format="1">
+  <advance width="413"/>
+  <unicode hex="003C"/>
+  <outline>
+    <component base="greater" xScale="-1" xOffset="413"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-06 14:43:53 +0000</string>
+    </dict>
+  </lib>
+</glyph>

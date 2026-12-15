@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acute" format="1">
+  <advance width="264"/>
+  <unicode hex="00B4"/>
+  <outline>
+    <component base="grave" xScale="-1" xOffset="264" identifier="8B191613"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-04-16 12:31:27 +0000</string>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>8B191613</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

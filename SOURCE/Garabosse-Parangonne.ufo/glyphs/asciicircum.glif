@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciicircum" format="1">
+  <advance width="498"/>
+  <unicode hex="005E"/>
+  <outline>
+    <contour>
+      <point x="86" y="365" type="curve" smooth="yes"/>
+      <point x="91" y="366"/>
+      <point x="96" y="369"/>
+      <point x="101" y="375" type="curve" smooth="yes"/>
+      <point x="259" y="591" type="line"/>
+      <point x="398" y="375" type="line" smooth="yes"/>
+      <point x="402" y="369"/>
+      <point x="407" y="367"/>
+      <point x="414" y="365" type="curve" smooth="yes"/>
+      <point x="420" y="363"/>
+      <point x="441" y="367"/>
+      <point x="445" y="371" type="curve" smooth="yes"/>
+      <point x="449" y="375"/>
+      <point x="449" y="378"/>
+      <point x="445" y="384" type="curve" smooth="yes"/>
+      <point x="259" y="671" type="line"/>
+      <point x="53" y="384" type="line" smooth="yes"/>
+      <point x="48" y="378"/>
+      <point x="49" y="375"/>
+      <point x="54" y="371" type="curve" smooth="yes"/>
+      <point x="59" y="367"/>
+      <point x="79" y="364"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-06 14:43:46 +0000</string>
+    </dict>
+  </lib>
+</glyph>

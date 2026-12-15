@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb" format="1">
+  <advance width="301"/>
+  <unicode hex="0300"/>
+  <outline>
+    <component base="grave"/>
+    <contour>
+      <point x="163" y="500" type="move" name="_top"/>
+    </contour>
+    <contour>
+      <point x="-22" y="772" type="move" name="top"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-08 18:52:24 +0000</string>
+    </dict>
+  </lib>
+</glyph>

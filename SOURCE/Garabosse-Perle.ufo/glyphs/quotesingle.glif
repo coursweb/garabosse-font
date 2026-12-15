@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotesingle" format="1">
+  <advance width="223"/>
+  <unicode hex="0027"/>
+  <outline>
+    <component base="comma" xOffset="-5" yOffset="667"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-06 14:43:46 +0000</string>
+    </dict>
+  </lib>
+</glyph>

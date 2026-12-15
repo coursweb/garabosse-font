@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eth" format="1">
+  <advance width="838"/>
+  <unicode hex="00D0"/>
+  <outline>
+    <component base="D" identifier="CC6FF250"/>
+    <component base="endash" xScale="1.1556" yScale="1.3056" xOffset="-52" yOffset="58"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-04-16 12:31:27 +0000</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>D</string>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>CC6FF250</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

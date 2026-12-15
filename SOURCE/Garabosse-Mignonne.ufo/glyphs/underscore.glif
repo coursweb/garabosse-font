@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="underscore" format="1">
+  <advance width="596"/>
+  <unicode hex="005F"/>
+  <outline>
+    <contour>
+      <point x="71" y="-77" type="curve"/>
+      <point x="505" y="-77" type="line"/>
+      <point x="578" y="-77"/>
+      <point x="578" y="-4"/>
+      <point x="505" y="-4" type="curve"/>
+      <point x="71" y="-4" type="line" smooth="yes"/>
+      <point x="-1" y="-4"/>
+      <point x="-1" y="-77"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-06 14:43:53 +0000</string>
+    </dict>
+  </lib>
+</glyph>

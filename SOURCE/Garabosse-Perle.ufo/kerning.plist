@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>braceleft</key>
+    <dict>
+      <key>braceright</key>
+      <integer>50</integer>
+    </dict>
+    <key>bracketleft</key>
+    <dict>
+      <key>bracketright</key>
+      <integer>50</integer>
+    </dict>
+    <key>n</key>
+    <dict>
+      <key>n_e</key>
+      <integer>0</integer>
+    </dict>
+    <key>parenleft</key>
+    <dict>
+      <key>parenright</key>
+      <integer>80</integer>
+    </dict>
+    <key>public.kern1.r</key>
+    <dict>
+      <key>public.kern2.o</key>
+      <integer>-20</integer>
+    </dict>
+    <key>slash</key>
+    <dict>
+      <key>slash</key>
+      <integer>-130</integer>
+    </dict>
+  </dict>
+</plist>

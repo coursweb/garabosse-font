@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedillacomb" format="1">
+  <advance width="222"/>
+  <unicode hex="0327"/>
+  <outline>
+    <component base="cedilla"/>
+    <contour>
+      <point x="111" y="0" type="move" name="_bottom"/>
+    </contour>
+    <contour>
+      <point x="111" y="-236" type="move" name="bottom"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-06 14:43:53 +0000</string>
+    </dict>
+  </lib>
+</glyph>

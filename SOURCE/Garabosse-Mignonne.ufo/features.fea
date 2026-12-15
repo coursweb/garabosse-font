@@ -1,0 +1,248 @@
+# automatic
+@All = [ A Aacute Acircumflex Adieresis Agrave Aring Atilde AE B C Ccedilla D Eth E Eacute Ecircumflex Edieresis Egrave Emacron F G H I Iacute Icircumflex Idieresis Igrave J K L M N Ntilde O Oacute Ocircumflex Odieresis Ograve Oslash Otilde OE P Thorn Q R S Scaron Germandbls T U Uacute Ucircumflex Udieresis Ugrave V W X Y Yacute Ydieresis Z Zcaron a aacute acircumflex adieresis agrave aring atilde ae b c ccedilla d eth e eacute ecircumflex edieresis egrave emacron f g h i idotless iacute icircumflex idieresis igrave j jdotless k l m n ntilde o oacute ocircumflex odieresis ograve oslash otilde oe p thorn q r s scaron germandbls t u uacute ucircumflex udieresis ugrave v w x y yacute ydieresis ygrave z zcaron f_f f_i f_l zero one two three four five six seven eight nine space nbspace period comma colon semicolon ellipsis exclam exclamdown question questiondown periodcentered bullet asterisk numbersign slash backslash periodcentered.case period.star periodcentered.star hyphen endash emdash underscore parenleft parenright braceleft braceright bracketleft bracketright quotesinglbase quotedblbase quotedblleft quotedblright quoteleft quoteright guillemetleft guillemetright guilsinglleft guilsinglright quotedbl quotesingle at ampersand paragraph section copyright registered trademark degree bar brokenbar dagger daggerdbl Euro cent dollar sterling yen plus minus multiply divide equal greater less asciicircum percent dieresiscomb dotaccentcomb gravecomb acutecomb circumflexcomb caroncomb ringcomb tildecomb macroncomb cedillacomb dieresis dotaccent grave acute circumflex caron ring tilde macron cedilla a_e a_o a_u_l_a c_h_e c_q_u_e d_e d_u_d_e_l_a e_a e_s e_t_t e_u eacute_e f_f_e f_v_e g_u h_o_f i_e l_e l_l_e l_u m_p n_e n_n_e o_idieresis o_idieresis_n_e o_t_e p_e p_m r_e r_i_c_e r_s s_c_e s_e s_l s_s_e s_t_e t_e t_t u_e u_l_l_e x_c_e x_l x_l_l_e x_s x_s_e ];
+
+@Uppercase = [ A Aacute Acircumflex Adieresis Agrave Aring Atilde AE B C Ccedilla D E Eacute Ecircumflex Edieresis Egrave Emacron F G H I Iacute Icircumflex Idieresis Igrave J K L M N Ntilde O Oacute Ocircumflex Odieresis Ograve Otilde OE P Q R S Scaron Germandbls T U Uacute Ucircumflex Udieresis Ugrave V W X Y Yacute Ydieresis Z Zcaron ];
+
+# Prefix: Languagesystems
+languagesystem DFLT dflt;
+
+languagesystem latn dflt;
+languagesystem latn ROM;
+languagesystem latn MOL;
+languagesystem latn CAT;
+
+feature aalt {
+feature case;
+} aalt;
+
+feature case {
+sub periodcentered by periodcentered.case;
+} case;
+
+feature liga {
+lookupflag IgnoreMarks;
+sub f f by f_f;
+sub f i by f_i;
+sub f l by f_l;
+
+sub period period by periodcentered;
+sub periodcentered' @Uppercase by periodcentered.case;
+sub period period period by ellipsis;
+sub periodcentered period by ellipsis;
+sub periodcentered.case period by ellipsis;
+
+lookup macron {
+      sub e' r periodcentered by emacron;
+      sub egrave' r periodcentered by emacron;
+      sub E' R periodcentered.case by Emacron;
+      sub Egrave' R periodcentered.case by Emacron;
+    	sub e' c periodcentered h by emacron;
+    	sub egrave' c periodcentered h by emacron;
+    	sub E' C periodcentered.case H by Emacron;
+    	sub Egrave' C periodcentered.case H by Emacron;
+    	sub eacute' t e periodcentered s s by emacron;
+    	sub egrave' t e periodcentered s s by emacron;
+    	sub Eacute' T E periodcentered.case S S by Emacron;
+    	sub Egrave' T E periodcentered.case S S by Emacron;
+      } macron;
+
+lookup ligaturesinclusives{
+	sub a periodcentered e by a_e;
+	sub a periodcentered o by a_o;
+	sub a u periodcentered agrave space l a by a_u_l_a;
+	sub agrave space l a periodcentered a u by a_u_l_a;
+	sub c periodcentered h e by c_h_e;
+	sub c periodcentered q u e by c_q_u_e;
+	sub d periodcentered e by d_e;
+	sub d u periodcentered d e space l a by d_u_d_e_l_a;
+	sub d e space l a periodcentered d u by d_u_d_e_l_a;
+	sub e periodcentered a by e_a;
+	sub e periodcentered s by e_s;
+	sub e periodcentered t t by e_t_t;
+	sub e periodcentered u by e_u;
+	sub r periodcentered e by r_e;
+	sub eacute periodcentered e by eacute_e;
+	sub f periodcentered f e by f_f_e;
+	sub f periodcentered v e by f_v_e;
+	sub g periodcentered u by g_u;
+	sub h o periodcentered f by h_o_f;
+	sub i periodcentered e by i_e;
+	sub l periodcentered e by l_e;
+	sub l periodcentered l e by l_l_e;
+	sub l periodcentered u by l_u;
+	sub m periodcentered p by m_p;
+	sub n periodcentered e by n_e;
+	sub n periodcentered n e by n_n_e;
+	sub o periodcentered idieresis by o_idieresis;
+	sub o periodcentered idieresis n e by o_idieresis_n_e;
+	sub o periodcentered t e by o_t_e;
+	sub p periodcentered e by p_e;
+	sub p periodcentered m by p_m;
+	sub r periodcentered e by r_e;
+	sub r periodcentered i c e by r_i_c_e;
+	sub r periodcentered s by r_s;
+	sub s periodcentered c e by s_c_e;
+	sub s periodcentered e by s_e;
+	sub s periodcentered l by s_l;
+	sub s periodcentered s e by s_s_e;
+	sub s periodcentered t e by s_t_e;
+	sub t periodcentered e by t_e;
+	sub t periodcentered t by t_t;
+	sub u periodcentered e by u_e;
+	sub u periodcentered l l e by u_l_l_e;
+	sub x periodcentered c e by x_c_e;
+	sub x periodcentered l by x_l;
+	sub x periodcentered l l e by x_l_l_e;
+	sub x periodcentered s by x_s;
+	sub x periodcentered s e by x_s_e;
+}ligaturesinclusives;
+} liga;
+
+feature ccmp {
+# automatic
+lookup ccmp_DFLT_1 {
+	@CombiningTopAccents = [acutecomb caroncomb circumflexcomb dieresiscomb dotaccentcomb gravecomb macroncomb ringcomb tildecomb];
+	lookupflag UseMarkFilteringSet @CombiningTopAccents;
+	sub i' @CombiningTopAccents by idotless;
+	sub j' @CombiningTopAccents by jdotless;
+} ccmp_DFLT_1;
+} ccmp;
+
+feature rlig {
+lookupflag IgnoreMarks;
+sub f f by f_f;
+sub f i by f_i;
+sub f l by f_l;
+
+sub period period by periodcentered;
+sub periodcentered' @Uppercase by periodcentered.case;
+sub period period period by ellipsis;
+sub periodcentered period by ellipsis;
+sub periodcentered.case period by ellipsis;
+
+lookup macron2 {
+      sub e' r periodcentered by emacron;
+      sub egrave' r periodcentered by emacron;
+      sub E' R periodcentered.case by Emacron;
+      sub Egrave' R periodcentered.case by Emacron;
+    	sub e' c periodcentered h by emacron;
+    	sub egrave' c periodcentered h by emacron;
+    	sub E' C periodcentered.case H by Emacron;
+    	sub Egrave' C periodcentered.case H by Emacron;
+    	sub eacute' t e periodcentered s s by emacron;
+    	sub egrave' t e periodcentered s s by emacron;
+    	sub Eacute' T E periodcentered.case S S by Emacron;
+    	sub Egrave' T E periodcentered.case S S by Emacron;
+      } macron2;
+
+lookup ligaturesinclusives2{
+	sub a periodcentered e by a_e;
+	sub a periodcentered o by a_o;
+	sub a u periodcentered agrave space l a by a_u_l_a;
+	sub agrave space l a periodcentered a u by a_u_l_a;
+	sub c periodcentered h e by c_h_e;
+	sub c periodcentered q u e by c_q_u_e;
+	sub d periodcentered e by d_e;
+	sub d u periodcentered d e space l a by d_u_d_e_l_a;
+	sub d e space l a periodcentered d u by d_u_d_e_l_a;
+	sub e periodcentered a by e_a;
+	sub e periodcentered s by e_s;
+	sub e periodcentered t t by e_t_t;
+	sub e periodcentered u by e_u;
+	sub r periodcentered e by r_e;
+	sub eacute periodcentered e by eacute_e;
+	sub f periodcentered f e by f_f_e;
+	sub f periodcentered v e by f_v_e;
+	sub g periodcentered u by g_u;
+	sub h o periodcentered f by h_o_f;
+	sub i periodcentered e by i_e;
+	sub l periodcentered e by l_e;
+	sub l periodcentered l e by l_l_e;
+	sub l periodcentered u by l_u;
+	sub m periodcentered p by m_p;
+	sub n periodcentered e by n_e;
+	sub n periodcentered n e by n_n_e;
+	sub o periodcentered idieresis by o_idieresis;
+	sub o periodcentered idieresis n e by o_idieresis_n_e;
+	sub o periodcentered t e by o_t_e;
+	sub p periodcentered e by p_e;
+	sub p periodcentered m by p_m;
+	sub r periodcentered e by r_e;
+	sub r periodcentered i c e by r_i_c_e;
+	sub r periodcentered s by r_s;
+	sub s periodcentered c e by s_c_e;
+	sub s periodcentered e by s_e;
+	sub s periodcentered l by s_l;
+	sub s periodcentered s e by s_s_e;
+	sub s periodcentered t e by s_t_e;
+	sub t periodcentered e by t_e;
+	sub t periodcentered t by t_t;
+	sub u periodcentered e by u_e;
+	sub u periodcentered l l e by u_l_l_e;
+	sub x periodcentered c e by x_c_e;
+	sub x periodcentered l by x_l;
+	sub x periodcentered l l e by x_l_l_e;
+	sub x periodcentered s by x_s;
+	sub x periodcentered s e by x_s_e;
+}ligaturesinclusives2;
+} rlig;
+
+feature dlig {
+lookupflag IgnoreMarks;
+sub d u d e l a by d_u_d_e_l_a;
+sub a u l a by a_u_l_a;
+sub o idieresis n e by o_idieresis_n_e;
+sub r i c e by r_i_c_e;
+sub r e by r_e;
+sub f f e by f_f_e;
+sub f v e by f_v_e;
+sub n n e by n_n_e;
+sub s t e by s_t_e;
+sub x c e by x_c_e;
+sub x l l e by x_l_l_e;
+sub x s e by x_s_e;
+sub a e by a_e;
+sub a o by a_o;
+sub c h e by c_h_e;
+sub c q u e by c_q_u_e;
+sub d e by d_e;
+sub e a by e_a;
+sub e s by e_s;
+sub e t t by e_t_t;
+sub e u by e_u;
+sub eacute e by eacute_e;
+sub g u by g_u;
+sub i e by i_e;
+sub l e by l_e;
+sub l l e by l_l_e;
+sub l u by l_u;
+sub m p by m_p;
+sub n e by n_e;
+sub h o f by h_o_f;
+sub o idieresis by o_idieresis;
+sub o t e by o_t_e;
+sub p e by p_e;
+sub p m by p_m;
+sub r e by r_e;
+sub r s by r_s;
+sub s c e by s_c_e;
+sub s e by s_e;
+sub s l by s_l;
+sub s s e by s_s_e;
+sub t e by t_e;
+sub t t by t_t;
+sub u e by u_e;
+sub u l l e by u_l_l_e;
+sub x l by x_l;
+sub s t e by s_t_e;
+sub x s by x_s;
+} dlig;
+
+feature ss01 {
+featureNames {
+	name "Period Star";
+};
+sub period by period.star ;
+sub periodcentered by periodcentered.star ;
+} ss01;
+

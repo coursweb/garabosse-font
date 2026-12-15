@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="l" format="1">
+  <advance width="294"/>
+  <unicode hex="006C"/>
+  <outline>
+    <contour>
+      <point x="42" y="0" type="curve" smooth="yes"/>
+      <point x="268" y="0" type="line" smooth="yes"/>
+      <point x="291" y="0"/>
+      <point x="293" y="55"/>
+      <point x="270" y="62" type="curve" smooth="yes"/>
+      <point x="248" y="69" type="line" smooth="yes"/>
+      <point x="223" y="77"/>
+      <point x="211" y="100"/>
+      <point x="211" y="138" type="curve" smooth="yes"/>
+      <point x="211" y="828" type="line" smooth="yes"/>
+      <point x="211" y="856"/>
+      <point x="184" y="862"/>
+      <point x="169" y="858" type="curve" smooth="yes"/>
+      <point x="58" y="827" type="line" smooth="yes"/>
+      <point x="33" y="820"/>
+      <point x="27" y="813"/>
+      <point x="27" y="794" type="curve" smooth="yes"/>
+      <point x="27" y="786"/>
+      <point x="31" y="772"/>
+      <point x="45" y="765" type="curve" smooth="yes"/>
+      <point x="55" y="760"/>
+      <point x="77" y="752"/>
+      <point x="83" y="749" type="curve" smooth="yes"/>
+      <point x="97" y="742"/>
+      <point x="99" y="734"/>
+      <point x="99" y="723" type="curve" smooth="yes"/>
+      <point x="99" y="139" type="line" smooth="yes"/>
+      <point x="99" y="101"/>
+      <point x="87" y="77"/>
+      <point x="62" y="69" type="curve" smooth="yes"/>
+      <point x="40" y="62" type="line" smooth="yes"/>
+      <point x="17" y="55"/>
+      <point x="19" y="0"/>
+    </contour>
+    <contour>
+      <point x="130" y="0" type="move" name="bottom"/>
+    </contour>
+    <contour>
+      <point x="130" y="425" type="move" name="center"/>
+    </contour>
+    <contour>
+      <point x="130" y="850" type="move" name="top"/>
+    </contour>
+    <contour>
+      <point x="247" y="850" type="move" name="topright"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-09 07:41:59 +0000</string>
+    </dict>
+  </lib>
+</glyph>

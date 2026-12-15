@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Germandbls" format="1">
+  <advance width="561"/>
+  <unicode hex="1E9E"/>
+  <outline>
+    <component base="germandbls"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-06 14:43:35 +0000</string>
+    </dict>
+  </lib>
+</glyph>

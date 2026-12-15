@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="periodcentered.case" format="1">
+  <advance width="231"/>
+  <outline>
+    <component base="period" yOffset="328"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-04-16 10:46:32 +0000</string>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>periodcentered</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>periodcentered</string>
+    </dict>
+  </lib>
+</glyph>

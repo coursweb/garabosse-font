@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t_t" format="1">
+  <advance width="626"/>
+  <unicode hex="F4970"/>
+  <outline>
+    <contour>
+      <point x="178" y="0" type="curve" smooth="yes"/>
+      <point x="218" y="0"/>
+      <point x="255" y="9"/>
+      <point x="290" y="38" type="curve" smooth="yes"/>
+      <point x="298" y="45"/>
+      <point x="298" y="52"/>
+      <point x="298" y="60" type="curve" smooth="yes"/>
+      <point x="298" y="83" type="line" smooth="yes"/>
+      <point x="298" y="91"/>
+      <point x="290" y="96"/>
+      <point x="283" y="94" type="curve" smooth="yes"/>
+      <point x="255" y="85"/>
+      <point x="233" y="81"/>
+      <point x="209" y="81" type="curve" smooth="yes"/>
+      <point x="172" y="81"/>
+      <point x="148" y="99"/>
+      <point x="148" y="141" type="curve"/>
+      <point x="149" y="408" type="line"/>
+      <point x="149" y="419"/>
+      <point x="155" y="430"/>
+      <point x="171" y="430" type="curve" smooth="yes"/>
+      <point x="354" y="430"/>
+      <point x="171" y="430"/>
+      <point x="354" y="430" type="curve"/>
+      <point x="363" y="430"/>
+      <point x="366" y="421"/>
+      <point x="366" y="407" type="curve" smooth="yes"/>
+      <point x="366" y="118" type="line" smooth="yes"/>
+      <point x="366" y="42"/>
+      <point x="412" y="0"/>
+      <point x="492" y="0" type="curve" smooth="yes"/>
+      <point x="532" y="0"/>
+      <point x="569" y="9"/>
+      <point x="604" y="38" type="curve" smooth="yes"/>
+      <point x="612" y="45"/>
+      <point x="612" y="52"/>
+      <point x="612" y="60" type="curve" smooth="yes"/>
+      <point x="612" y="83" type="line" smooth="yes"/>
+      <point x="612" y="91"/>
+      <point x="604" y="96"/>
+      <point x="597" y="94" type="curve" smooth="yes"/>
+      <point x="569" y="85"/>
+      <point x="547" y="81"/>
+      <point x="523" y="81" type="curve" smooth="yes"/>
+      <point x="486" y="81"/>
+      <point x="462" y="99"/>
+      <point x="462" y="141" type="curve"/>
+      <point x="463" y="408" type="line"/>
+      <point x="463" y="419"/>
+      <point x="469" y="430"/>
+      <point x="485" y="430" type="curve" smooth="yes"/>
+      <point x="577" y="430" type="line" smooth="yes"/>
+      <point x="585" y="430"/>
+      <point x="592" y="435"/>
+      <point x="598" y="447" type="curve" smooth="yes"/>
+      <point x="618" y="488" type="line" smooth="yes"/>
+      <point x="621" y="493"/>
+      <point x="619" y="500"/>
+      <point x="613" y="500" type="curve" smooth="yes"/>
+      <point x="474" y="500" type="line" smooth="yes"/>
+      <point x="469" y="500"/>
+      <point x="465" y="503"/>
+      <point x="464" y="512" type="curve" smooth="yes"/>
+      <point x="461" y="560" type="line" smooth="yes"/>
+      <point x="460" y="568"/>
+      <point x="449" y="569"/>
+      <point x="442" y="564" type="curve" smooth="yes"/>
+      <point x="414" y="544"/>
+      <point x="385" y="518"/>
+      <point x="355" y="500" type="curve"/>
+      <point x="160" y="500" type="line"/>
+      <point x="155" y="500"/>
+      <point x="151" y="503"/>
+      <point x="150" y="512" type="curve" smooth="yes"/>
+      <point x="147" y="560" type="line" smooth="yes"/>
+      <point x="146" y="568"/>
+      <point x="135" y="569"/>
+      <point x="128" y="564" type="curve" smooth="yes"/>
+      <point x="98" y="542"/>
+      <point x="66" y="511"/>
+      <point x="34" y="494" type="curve" smooth="yes"/>
+      <point x="25" y="489"/>
+      <point x="23" y="486"/>
+      <point x="23" y="479" type="curve" smooth="yes"/>
+      <point x="23" y="444" type="line" smooth="yes"/>
+      <point x="23" y="441"/>
+      <point x="24" y="435"/>
+      <point x="30" y="433" type="curve" smooth="yes"/>
+      <point x="40" y="430" type="line"/>
+      <point x="53" y="427"/>
+      <point x="52" y="416"/>
+      <point x="52" y="407" type="curve" smooth="yes"/>
+      <point x="52" y="118" type="line" smooth="yes"/>
+      <point x="52" y="42"/>
+      <point x="98" y="0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-04-16 12:19:34 +0000</string>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>t</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>t</string>
+    </dict>
+  </lib>
+</glyph>

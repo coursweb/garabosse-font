@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb" format="1">
+  <advance width="333"/>
+  <unicode hex="0302"/>
+  <outline>
+    <component base="circumflex"/>
+    <contour>
+      <point x="164" y="500" type="move" name="_top"/>
+    </contour>
+    <contour>
+      <point x="62" y="769" type="move" name="top"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-06 14:43:53 +0000</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="semicolon" format="1">
+  <advance width="251"/>
+  <unicode hex="003B"/>
+  <outline>
+    <component base="period" xOffset="20" yOffset="286"/>
+    <component base="comma" xOffset="-7"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-06 14:43:46 +0000</string>
+    </dict>
+  </lib>
+</glyph>

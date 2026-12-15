@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hyphen" format="1">
+  <advance width="394"/>
+  <unicode hex="002D"/>
+  <outline>
+    <contour>
+      <point x="71" y="222" type="curve"/>
+      <point x="323" y="222" type="line"/>
+      <point x="365" y="222"/>
+      <point x="365" y="313"/>
+      <point x="323" y="313" type="curve"/>
+      <point x="71" y="313" type="line" smooth="yes"/>
+      <point x="29" y="313"/>
+      <point x="29" y="222"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2025-09-07 11:47:41 +0000</string>
+    </dict>
+  </lib>
+</glyph>
